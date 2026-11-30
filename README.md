@@ -1080,4 +1080,8 @@ It also discusses the limitations, ethical considerations, and future developmen
 
 Thus, the objectives of the experiment were successfully achieved.
 
-# Result
+# Result:
+The study of Generative AI and Large Language Models
+was successfully completed. The fundamental concepts,
+architectures, applications, training processes, and
+scaling impacts were studied and understood.
